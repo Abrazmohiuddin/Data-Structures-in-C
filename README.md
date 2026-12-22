@@ -1,6 +1,6 @@
 # Data Structures in C
 
-Data structures lab programs in plain standard C. Each program is one file that compiles and runs by itself.
+Data structures lab programs in C , by Abraz Mohiuddin.
 
 ## How to run a program
 
@@ -11,11 +11,8 @@ gcc 01_Arrays/01_traversal_and_linear_search.c -o program
 
 On Windows, run `program.exe` instead of `./program`.
 
-## Programs (91 files)
 
-### Combined Programs
 
-One program per topic with all its operations together. Written by [The-Faizan](https://github.com/The-Faizan/Data-Structure-Sem-03-) and included unchanged.
 
 - [01. Arrays](00_Combined_Programs/01_arrays.c)
 - [02. Strings](00_Combined_Programs/02_strings.c)
