@@ -1,4 +1,4 @@
-/* =====================================================================
+/* 
    SELECTION SORT (with pass-by-pass output)
    ---------------------------------------------------------------------
    IDEA  : the array has a SORTED part (left) and an UNSORTED part (right).
@@ -12,7 +12,7 @@
    TIME  : O(n^2) in ALL cases (it always scans the whole unsorted part)
    SPACE : O(1)     SWAPS: at most n-1 (fewest of the three)
    STABLE: no (a long-distance swap can jump over an equal element)
-   ===================================================================== */
+    */
 #include <stdio.h>
 
 void printArray(int a[], int n)
