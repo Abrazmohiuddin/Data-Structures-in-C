@@ -1,6 +1,6 @@
-/* =====================================================================
+/* 
    BUBBLE SORT (with pass-by-pass output)
-   ---------------------------------------------------------------------
+
    IDEA  : compare NEIGHBOURS a[j] and a[j+1]; if they are in the wrong
            order, swap them. One full pass pushes ("bubbles") the LARGEST
            remaining element to the end. After pass i, the last i elements
@@ -11,7 +11,7 @@
    PASSES: at most n-1.
    TIME  : worst/average O(n^2), best O(n) (already sorted, with flag)
    SPACE : O(1)      STABLE: yes (equal elements keep their order)
-   ===================================================================== */
+    */
 #include <stdio.h>
 
 void printArray(int a[], int n)
